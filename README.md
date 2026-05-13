@@ -42,15 +42,6 @@ I'm a passionate **Java Developer** and **Frontend Developer** just starting my 
 
 ---
 
-## 🌟 Goals for 2026
-
-- [ ] Complete DSA in Java
-- [ ] Build frontend projects with HTML, CSS & JavaScript
-- [ ] Solve 100+ problems on LeetCode
-- [ ] Build real-world Java + Frontend projects
-- [ ] Land a great placement! 🎓
-
----
 
 ## 🤝 Connect With Me
 
